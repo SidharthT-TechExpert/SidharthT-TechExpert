@@ -168,7 +168,7 @@ const sidharth = {
     <tr>
       <td>
         <img
-          src="https://github-readme-stats-hpkr.vercel.app/api?username=Sidhartht-TechExpert&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5"
+          src="https://github-readme-stats-hpkr.vercel.app/api?username=SidharthT-TechExpert&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5"
           alt="GitHub Stats"
           height="180"
         />
